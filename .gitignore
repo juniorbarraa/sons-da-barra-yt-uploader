@@ -1,0 +1,7 @@
+# NUNCA commite credenciais nem vídeos.
+token.json
+client_secrets.json
+.env
+*.mp4
+downloads/
+__pycache__/
