@@ -6,30 +6,9 @@
   },
   "defaults": {
     "categoryId": "27",
-    "language": "en",
+    "language": "pt",
     "privacyStatus": "private",
-    "tags": [
-      "personal finance",
-      "personal finance for beginners",
-      "personal finance basics",
-      "personal finance tips",
-      "ai stocks crash",
-      "stock market crash 2026",
-      "smart money",
-      "dividend stocks",
-      "investing for beginners",
-      "how to invest",
-      "stock market news",
-      "passive income",
-      "financial education",
-      "S&P 500",
-      "nasdaq crash",
-      "bitcoin crash",
-      "investing basics",
-      "portfolio",
-      "warren buffett",
-      "fintellect lab"
-    ]
+    "tags": []
   },
   "drive_folder_id": "",
   "items": []
